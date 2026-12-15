@@ -2,6 +2,11 @@
 
 # Oreo Doodle Icons ✏️
 
+[![npm version](https://img.shields.io/npm/v/%40oreo-design%2Fdoodle-icons)](https://www.npmjs.com/package/@oreo-design/doodle-icons)
+[![npm downloads](https://img.shields.io/npm/dm/%40oreo-design%2Fdoodle-icons)](https://www.npmjs.com/package/@oreo-design/doodle-icons)
+[![skills.sh](https://www.skills.sh/b/oreo-design/doodle-icons)](https://skills.sh/oreo-design/doodle-icons)
+[![license](https://img.shields.io/github/license/oreo-design/doodle-icons?color=blue)](LICENSE)
+
 **204 free hand-drawn icons that never sit still.**
 
 Every stroke draws itself in, then keeps boiling like a Saturday-morning cartoon.
